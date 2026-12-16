@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 460" font-family="sans-serif">
+<rect width="920" height="460" fill="#FBF6EC"/>
+<text x="36" y="52" font-size="27" font-weight="700" fill="#2B2118">Festival Aurora — paleta e cronograma</text>
+<rect x="36" y="76" width="152" height="104" rx="10" fill="#661EB8"/><text x="36" y="206" font-size="15" font-weight="700" fill="#2B2118">Primária</text><text x="36" y="228" font-size="14" fill="#6B5B49">#661EB8</text>
+<rect x="208" y="76" width="152" height="104" rx="10" fill="#D629B9"/><text x="208" y="206" font-size="15" font-weight="700" fill="#2B2118">Secundária</text><text x="208" y="228" font-size="14" fill="#6B5B49">#D629B9</text>
+<rect x="380" y="76" width="152" height="104" rx="10" fill="#93EE2B"/><text x="380" y="206" font-size="15" font-weight="700" fill="#2B2118">Acento</text><text x="380" y="228" font-size="14" fill="#6B5B49">#93EE2B</text>
+<rect x="552" y="76" width="152" height="104" rx="10" fill="#231434"/><text x="552" y="206" font-size="15" font-weight="700" fill="#2B2118">Noite</text><text x="552" y="228" font-size="14" fill="#6B5B49">#231434</text>
+<rect x="724" y="76" width="152" height="104" rx="10" fill="#F5F1F8"/><text x="724" y="206" font-size="15" font-weight="700" fill="#2B2118">Papel</text><text x="724" y="228" font-size="14" fill="#6B5B49">#F5F1F8</text>
+<line x1="36" y1="330" x2="884" y2="330" stroke="#B09A7E" stroke-width="3"/>
+<circle cx="56" cy="330" r="11" fill="#661EB8"/><text x="56" y="306" text-anchor="middle" font-size="14" font-weight="700" fill="#2B2118">D-30</text><text x="56" y="362" text-anchor="middle" font-size="12" fill="#6B5B49">20/11</text>
+<circle cx="157" cy="330" r="11" fill="#D629B9"/><text x="157" y="306" text-anchor="middle" font-size="14" font-weight="700" fill="#2B2118">D-21</text><text x="157" y="362" text-anchor="middle" font-size="12" fill="#6B5B49">29/11</text>
+<circle cx="258" cy="330" r="11" fill="#93EE2B"/><text x="258" y="306" text-anchor="middle" font-size="14" font-weight="700" fill="#2B2118">D-14</text><text x="258" y="362" text-anchor="middle" font-size="12" fill="#6B5B49">06/12</text>
+<circle cx="359" cy="330" r="11" fill="#661EB8"/><text x="359" y="306" text-anchor="middle" font-size="14" font-weight="700" fill="#2B2118">D-14</text><text x="359" y="362" text-anchor="middle" font-size="12" fill="#6B5B49">06/12</text>
+<circle cx="460" cy="330" r="11" fill="#D629B9"/><text x="460" y="306" text-anchor="middle" font-size="14" font-weight="700" fill="#2B2118">D-10</text><text x="460" y="362" text-anchor="middle" font-size="12" fill="#6B5B49">10/12</text>
+<circle cx="561" cy="330" r="11" fill="#93EE2B"/><text x="561" y="306" text-anchor="middle" font-size="14" font-weight="700" fill="#2B2118">D-7</text><text x="561" y="362" text-anchor="middle" font-size="12" fill="#6B5B49">13/12</text>
+<circle cx="662" cy="330" r="11" fill="#661EB8"/><text x="662" y="306" text-anchor="middle" font-size="14" font-weight="700" fill="#2B2118">D-2</text><text x="662" y="362" text-anchor="middle" font-size="12" fill="#6B5B49">18/12</text>
+<circle cx="763" cy="330" r="11" fill="#D629B9"/><text x="763" y="306" text-anchor="middle" font-size="14" font-weight="700" fill="#2B2118">D-0</text><text x="763" y="362" text-anchor="middle" font-size="12" fill="#6B5B49">20/12</text>
+<circle cx="864" cy="330" r="11" fill="#93EE2B"/><text x="864" y="306" text-anchor="middle" font-size="14" font-weight="700" fill="#2B2118">D+1</text><text x="864" y="362" text-anchor="middle" font-size="12" fill="#6B5B49">21/12</text>
+<text x="36" y="424" font-size="14" fill="#6B5B49">do post de anúncio (D-30) ao agradecimento (D+1) — gerado pelo próprio ara862</text></svg>
